@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Full Stack Development Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+      min-height: 100vh;
+      color: #222;
+    }
+    .glass {
+      background: rgba(255,255,255,0.15);
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+      backdrop-filter: blur(8px);
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+    .header {
+      padding: 2rem 0 1rem 0;
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .portfolio-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-left: 0.5rem;
+      color: #fff;
+      text-shadow: 0 2px 8px #2575fc;
+    }
+    .nav-list {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 1rem;
+      list-style: none;
+      padding: 0;
+    }
+    .nav-list a {
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 500;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      transition: background 0.3s, transform 0.3s;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .nav-list a:hover {
+      background: #fff;
+      color: #2575fc;
+      transform: scale(1.08);
+    }
+    .main-content {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+    .welcome-section h2 {
+      font-size: 2rem;
+      color: #2575fc;
+      margin-bottom: 0.5rem;
+      text-align: center;
+    }
+    .welcome-section p {
+      font-size: 1.2rem;
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #333;
+    }
+    .topics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .topic-card {
+      background: rgba(255,255,255,0.25);
+      border-radius: 12px;
+      padding: 1.5rem 1rem;
+      text-align: center;
+      color: #2575fc;
+      font-weight: 600;
+      font-size: 1.1rem;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(31,38,135,0.12);
+      transition: background 0.3s, transform 0.3s, color 0.3s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.7rem;
+    }
+    .topic-card i {
+      font-size: 2.2rem;
+      margin-bottom: 0.3rem;
+      transition: color 0.3s;
+    }
+    .topic-card:hover {
+      background: #2575fc;
+      color: #fff;
+      transform: translateY(-6px) scale(1.05);
+    }
+    .topic-card:hover i {
+      color: #fff;
+    }
+    .interactive-demo {
+      background: rgba(255,255,255,0.18);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-top: 2rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(31,38,135,0.12);
+    }
+    .theme-btn {
+      padding: 0.7rem 1.5rem;
+      margin: 0.5rem;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      background: #2575fc;
+      color: #fff;
+      transition: background 0.3s, color 0.3s;
+    }
+    .theme-btn:hover {
+      background: #6a11cb;
+      color: #fff;
+    }
+    .footer {
+      text-align: center;
+      padding: 1rem 0;
+      color: #fff;
+      font-size: 1rem;
+      margin-top: 2rem;
+      background: rgba(37,117,252,0.25);
+      border-radius: 0 0 16px 16px;
+    }
+    @media (max-width: 600px) {
+      .main-content {
+        padding: 1rem;
+      }
+      .topics-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header glass">
+    <div class="container">
+      <h1>
+        <i class="fa-solid fa-laptop-code"></i>
+        <span class="portfolio-title">Full Stack Development Portfolio</span>
+      </h1>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="fullstack.html"><i class="fa-solid fa-layer-group"></i> Full Stack</a></li>
+          <li><a href="html.html"><i class="fa-brands fa-html5"></i> HTML</a></li>
+          <li><a href="css.html"><i class="fa-brands fa-css3-alt"></i> CSS</a></li>
+          <li><a href="bootstrap.html"><i class="fa-brands fa-bootstrap"></i> Bootstrap</a></li>
+          <li><a href="javascript.html"><i class="fa-brands fa-js"></i> JavaScript</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content glass container">
+    <section class="welcome-section">
+      <h2>Welcome</h2>
+      <p>
+        🚀 Unlock your coding journey!<br>
+        Explore interactive examples and modern web technologies.<br>
+        Click a topic below to learn and experiment.
+      </p>
+      <div class="topics-grid">
+        <a href="fullstack.html" class="topic-card">
+          <i class="fa-solid fa-layer-group"></i>
+          <span>Full Stack</span>
+        </a>
+        <a href="html.html" class="topic-card">
+          <i class="fa-brands fa-html5"></i>
+          <span>HTML</span>
+        </a>
+        <a href="css.html" class="topic-card">
+          <i class="fa-brands fa-css3-alt"></i>
+          <span>CSS</span>
+        </a>
+        <a href="bootstrap.html" class="topic-card">
+          <i class="fa-brands fa-bootstrap"></i>
+          <span>Bootstrap</span>
+        </a>
+        <a href="javascript.html" class="topic-card">
+          <i class="fa-brands fa-js"></i>
+          <span>JavaScript</span>
+        </a>
+      </div>
+      <div class="interactive-demo">
+        <h3>🎨 Try Me: Change Theme Color!</h3>
+        <p>Click a button to switch the background gradient:</p>
+        <button class="theme-btn" onclick="setTheme('blue')">Blue</button>
+        <button class="theme-btn" onclick="setTheme('green')">Green</button>
+        <button class="theme-btn" onclick="setTheme('purple')">Purple</button>
+      </div>
+    </section>
+  </main>
+  <footer class="footer glass">
+    <div class="container">
+      <p>© 2025 Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>
+    function setTheme(color) {
+      let gradient;
+      if (color === 'blue') {
+        gradient = 'linear-gradient(135deg, #6a11cb 0%, #2575fc 100%)';
+      } else if (color === 'green') {
+        gradient = 'linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)';
+      } else if (color === 'purple') {
+        gradient = 'linear-gradient(135deg, #c471f5 0%, #fa71cd 100%)';
+      }
+      document.body.style.background = gradient;
+    }
+  </script>
+</body>
+</html>
